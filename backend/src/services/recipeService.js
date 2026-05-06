@@ -3,7 +3,7 @@ import path from 'path'
 import { fileURLToPath } from 'url'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
-const DATA_PATH = path.join(__dirname, '..', 'data', 'recipes.json')
+const DATA_PATH = path.join(__dirname, '..', '..', 'data', 'recipes.json')
 
 export async function readRecipes() {
   const raw = await fs.readFile(DATA_PATH, 'utf8')

@@ -17,8 +17,6 @@ function normalizeRecipe(raw) {
 
 function validateShape(r) {
   if (!r.name) return 'חסר שם מתכון'
-  // We no longer throw errors if ingredients or instructions are missing.
-  // The user can edit the draft in the frontend.
   return null
 }
 
